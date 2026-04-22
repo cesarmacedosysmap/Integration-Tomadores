@@ -1,0 +1,26 @@
+version: '3'
+networks:
+  sysmap: 
+    external: true
+services:
+  integration-tomadores:
+    image: integration-tomadores
+    container_name: integration-tomadores
+    restart: always
+    environment: 
+      - CUSTOMER_HOUR=
+      - CUSTOMER_MINUTE=
+      - EMPLOYEE_HOUR=
+      - EMPLOYEE_MINUTE=
+      - HASH=
+      - URL_SSG=
+      - SSG_USER=
+      - SSG_PASSWORD=
+      - SSG_ENDPOINT_LOGIN=
+    networks:
+      - sysmap      
+    logging:
+      options:
+        max-size: 10m
+    volumes:
+      - /etc/localtime:/etc/localtime

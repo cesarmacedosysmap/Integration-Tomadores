@@ -1,0 +1,13 @@
+.env
+node_modules
+coverage
+package-lock.json
+.vscode
+data
+docker-compose.exemple
+logs
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+json
